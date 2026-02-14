@@ -1,0 +1,14 @@
+<div class="gallery">
+  <div class="tall"> --- 1 --- </div>
+  <div class="wide"> --- 2 --- </div>
+  <div> --- 3 --- </div>
+  <div> --- 4 --- </div>
+</div>
+
+<style>
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.gallery div { background: #555; height: 150px; filter: grayscale(100%); transition: 0.5s; }
+.gallery div:hover { filter: grayscale(0%); }
+.tall { grid-row: span 2; height: 310px !important; }
+.wide { grid-column: span 2; }
+</style>

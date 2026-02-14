@@ -1,0 +1,14 @@
+<div class="timeline">
+  <div class="event"><span></span> 2025: Started</div>
+  <div class="event"><span></span> 2026: Working</div>
+</div>
+<style>
+.timeline { display: flex; flex-direction: column; gap: 30px; border-left: 2px solid #ccc; padding-left: 20px; }
+.event { position: relative; }
+.event span { 
+  position: absolute; left: -27px; width: 12px; height: 12px; 
+  background: red; border-radius: 50%; animation: pulse-red 2s infinite; 
+}
+@keyframes pulse-red { 0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); } 
+70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(255, 0, 0, 0); } 100% { transform: scale(0.95); } }
+</style>

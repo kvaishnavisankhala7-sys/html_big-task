@@ -1,0 +1,17 @@
+<div class="pricing-wrapper">
+  <div class="card">Basic</div>
+  <div class="card highlighted">Pro</div>
+  <div class="card">Elite</div>
+</div>
+
+<style>
+.pricing-wrapper { display: flex; gap: 20px; justify-content: center; padding: 50px; }
+.card { width: 200px; padding: 30px; border: 1px solid #ddd; }
+.highlighted { 
+  transform: scale(1.1); border: 2px solid rgb(122, 118, 121);
+  background: linear-gradient(270deg, #ff9a9e, #fad0c4);
+  background-size: 400% 400%;
+  animation: gradientShift 5s infinite;
+}
+@keyframes gradientShift { 0% {background-position:0% 50%} 50% {background-position:100% 50%} 100% {background-position:0% 50%} }
+</style>

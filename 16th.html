@@ -1,0 +1,14 @@
+<footer class="main-footer">
+  <div class="f-col">Links</div><div class="f-col">About</div>
+  <div class="f-col">Social</div><div class="f-col">Contact</div>
+</footer>
+
+<style>
+.main-footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4-column footer */
+  padding: 20px; background: #222; color: white;
+}
+.f-col:hover { color: #2d46eb; transition: 0.3s; }
+@media (max-width: 600px) { .main-footer { grid-template-columns: 1fr; } }
+</style>

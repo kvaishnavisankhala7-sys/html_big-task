@@ -1,0 +1,13 @@
+<div class="progress-wrap">
+  <div class="progress-track"><div class="progress-fill"></div></div>
+</div>
+
+<style>
+.progress-wrap { display: flex; flex-direction: column; width: 100%; max-width: 400px; }
+.progress-track { background: #eee; height: 15px; border-radius: 10px; width: 100%; }
+.progress-fill { 
+  background: #2d3fe3; height: 100%; width: 0; 
+  animation: fillProgress 2s forwards; 
+}
+@keyframes fillProgress { to { width: 75%; } }
+</style>

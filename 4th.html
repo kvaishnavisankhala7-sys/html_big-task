@@ -1,0 +1,19 @@
+<section class="hero">
+  <div class="content">
+    <h1>Modern Design</h1>
+    <button class="pulse-btn">Get Started</button>
+  </div>
+  <div class="image-box">Image-box</div>
+</section>
+
+<style>
+.hero { display: flex; height: 400px; align-items: center; padding: 50px; background: #f4f4f4; }
+.content { flex: 1; animation: slideIn 1s; }
+.image-box { flex: 1; height: 100%; background: #ccc; }
+.pulse-btn {
+  padding: 10px 20px; background: rgb(239, 34, 123); color: white; border: none;
+  animation: pulse 2s infinite; cursor: pointer;
+}
+@keyframes slideIn { from { transform: translateX(-50px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(215, 78, 144, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(0,0,255,0); } 100% { box-shadow: 0 0 0 0 rgba(0,0,255,0); } }
+</style>

@@ -1,0 +1,17 @@
+<div class="btn-container">
+  <button class="b1">Style 1</button>
+  <button class="b2">Style 2</button>
+  <button class="b3">Style 3</button>
+  <button class="b4">Style 4</button>
+  <button class="b5">Style 5</button>
+</div>
+
+<style>
+.btn-container { display: flex; gap: 15px; flex-wrap: wrap; }
+button { padding: 10px 20px; cursor: pointer; transition: 0.3s; }
+.b1:hover { transform: scale(1.1); }
+.b2:hover { background: #333; color: white; }
+.b3:hover { letter-spacing: 2px; }
+.b4:hover { border-radius: 20px; }
+.b5:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+</style>

@@ -1,0 +1,14 @@
+<div class="shop-container">
+  <aside class="shop-sidebar">Filters</aside>
+  <main class="product-grid">
+    <div class="product">Add to Cart</div>
+    <div class="product">Add to Cart</div>
+  </main>
+</div>
+
+<style>
+.shop-container { display: grid; grid-template-columns: 200px 1fr; gap: 15px; }
+.product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.product { background: #f9f9f9; padding: 20px; text-align: center; }
+.product:hover { background: #e0e0e0; transition: 0.3s; }
+</style>

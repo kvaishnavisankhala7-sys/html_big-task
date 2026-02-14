@@ -1,0 +1,12 @@
+<div class="testi-container">
+  <div class="testi-card">"Great service!"</div>
+</div>
+<style>
+.testi-container { display: flex; justify-content: center; padding: 50px; }
+.testi-card { 
+  padding: 20px; background: white; border: 1px solid #ddd;
+  animation: float 5s ease-in-out infinite; transition: background 0.5s;
+}
+.testi-card:hover { background: #e89de1; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+</style>

@@ -1,0 +1,16 @@
+<div class="magazine-grid">
+  <article class="featured">Featured Article</article>
+  <article>News 1</article>
+  <article>News 2</article>
+</div>
+
+<style>
+.magazine-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  animation: fadeIn 1.5s ease;
+}
+.featured { grid-column: span 2; background: #eee; height: 200px; } /* Column Span - Special Instruction */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+</style>

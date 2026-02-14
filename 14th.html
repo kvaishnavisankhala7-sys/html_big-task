@@ -1,0 +1,12 @@
+<div class="split-wrapper">
+  <div class="side-a">50% Left</div>
+  <div class="side-b">50% Right</div>
+</div>
+
+<style>
+.split-wrapper { display: flex; height: 300px; animation: fadeIn 1s; }
+.side-a, .side-b { flex: 1; display: flex; align-items: center; justify-content: center; } /* 50-50 Split */
+.side-a { background: #f4f4f4; }
+.side-b { background: #ddd; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+</style>
